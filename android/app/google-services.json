@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "380011391358",
+    "project_id": "jurnalmodul12-2214",
+    "storage_bucket": "jurnalmodul12-2214.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380011391358:android:d4b4d57c380367d9796b2f",
+        "android_client_info": {
+          "package_name": "com.example.tpmodul12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgnHhX5mNtmrQZjkg2N2snHzL5sRYc53U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
